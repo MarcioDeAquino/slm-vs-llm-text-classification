@@ -1,0 +1,7 @@
+{
+  "test_wall_min": 6.013348569550006,
+  "peak_vram_infer_gb": 1.613372928,
+  "n_test": 800,
+  "ACC_quick": 0.88625,
+  "U/E_quick": 0.0
+}

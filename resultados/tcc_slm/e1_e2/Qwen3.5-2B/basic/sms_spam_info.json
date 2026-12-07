@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen3.5-2B",
+  "dataset": "sms_spam",
+  "prompt_type": "basic",
+  "n": 800,
+  "wall_s": 377.48139198399986,
+  "peak_vram_gb": 3.846043136,
+  "batch_size": 16,
+  "throughput_ex_s": 20.987813013996178,
+  "peak_vram_batch_gb": 4.798057984,
+  "thinking_rate": 0.0
+}

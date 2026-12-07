@@ -1,0 +1,21 @@
+{
+  "model": "DistilBERT",
+  "dataset": "sms_spam",
+  "device": "Tesla T4",
+  "precision": "bf16",
+  "epochs": 3,
+  "best_epoch": 1,
+  "best_val_loss": 0.08009617211090427,
+  "n_truncated": 0,
+  "train_min": 1.0600480901333336,
+  "params_m": 66.95501,
+  "model_mb": 133.91002,
+  "lat_mean_s": 0.010394286088751415,
+  "lat_p95_s": 0.014616021349991114,
+  "throughput_ex_s": 366.39401369119383,
+  "peak_vram_train_gb": 2.232092672,
+  "peak_vram_infer_gb": 1.1085696,
+  "lote_vs_b1_concordancia": 1.0,
+  "curve": "[{\"epoch\": 1, \"val_loss\": 0.08009617211090427, \"elapsed_min\": 0.3709433092833327}, {\"epoch\": 2, \"val_loss\": 0.1179412106224837, \"elapsed_min\": 0.7165514615000006}, {\"epoch\": 3, \"val_loss\": 0.1162630859510545, \"elapsed_min\": 1.0600441013666664}]",
+  "debug": false
+}

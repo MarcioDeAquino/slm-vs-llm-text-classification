@@ -1,0 +1,55 @@
+{
+  "model": "Qwen/Qwen3.5-9B",
+  "dataset": "Corona_NLP_new",
+  "loader": "AutoModelForCausalLM",
+  "gpu": "NVIDIA L4",
+  "transformers": "5.24.0",
+  "peft": "0.22.0",
+  "n_train": 9000,
+  "train_cap": null,
+  "n_val_used": 400,
+  "n_truncated": 0,
+  "max_text_tokens": 512,
+  "epochs": 1,
+  "total_steps": 1125,
+  "token_budget_start": 2048,
+  "token_budget_end": 2048,
+  "n_oom_retries": 0,
+  "effective_batch": 8,
+  "lr": 0.0002,
+  "lora_r": 16,
+  "lora_alpha": 16,
+  "trainable_params": 43278336,
+  "train_min": 58.52745419954999,
+  "s_per_step": 3.1214642239759995,
+  "peak_vram_train_gb": 20.326631424,
+  "weights_gb": 17.92467456,
+  "best_step": 1125,
+  "best_val_loss": 0.04832349066622555,
+  "curve": [
+    {
+      "step": 281,
+      "train_loss_recent": 0.08106432585045695,
+      "val_loss": 0.07557788342237473,
+      "elapsed_min": 14.68797949576668
+    },
+    {
+      "step": 562,
+      "train_loss_recent": 0.05599527973681688,
+      "val_loss": 0.06626358715817332,
+      "elapsed_min": 29.284178707333346
+    },
+    {
+      "step": 844,
+      "train_loss_recent": 0.06668154420331121,
+      "val_loss": 0.054464068822562696,
+      "elapsed_min": 43.92264182041666
+    },
+    {
+      "step": 1125,
+      "train_loss_recent": 0.04454529182985425,
+      "val_loss": 0.04832349066622555,
+      "elapsed_min": 58.51444132434999
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+# pesos de modelos e checkpoints (grandes demais para o git)
+*.safetensors
+*.pt
+*.pth
+*.bin
+saida/

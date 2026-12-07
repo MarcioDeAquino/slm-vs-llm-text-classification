@@ -1,0 +1,12 @@
+{
+  "model": "google/gemma-4-E4B-it",
+  "dataset": "sms_spam",
+  "prompt_type": "basic",
+  "n": 800,
+  "wall_s": 510.46121597099955,
+  "peak_vram_gb": 15.952574464,
+  "batch_size": 16,
+  "throughput_ex_s": 16.940364107136357,
+  "peak_vram_batch_gb": 16.784960512,
+  "thinking_rate": 0.0
+}

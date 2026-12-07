@@ -1,0 +1,3 @@
+model,n,ACC,U/E,U,E,F1w_valid,F1m_valid,U/E_strict,thinking_rate,hit_max_tokens
+Qwen3.5-0.8B,800,0.8438,0.0,0.0,0.0,0.8518,0.6988,0.0,0.0,0.0
+gemma-4-E2B-it,800,0.8562,0.0037,0.0,0.0037,0.8758,0.7746,0.0037,0.0,0.0

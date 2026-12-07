@@ -1,0 +1,12 @@
+{
+  "model": "google/gemma-4-E4B-it",
+  "dataset": "ecommerceDataset",
+  "prompt_type": "few_shot",
+  "n": 800,
+  "wall_s": 546.6843331210002,
+  "peak_vram_gb": 16.405940736,
+  "batch_size": 16,
+  "throughput_ex_s": 5.509008320010518,
+  "peak_vram_batch_gb": 19.824303104,
+  "thinking_rate": 0.0
+}

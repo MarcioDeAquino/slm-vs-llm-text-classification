@@ -1,0 +1,21 @@
+{
+  "model": "DistilBERT",
+  "dataset": "financial_sentiment",
+  "device": "Tesla T4",
+  "precision": "bf16",
+  "epochs": 3,
+  "best_epoch": 2,
+  "best_val_loss": 0.38046052283847454,
+  "n_truncated": 0,
+  "train_min": 0.9974860064333332,
+  "params_m": 66.955779,
+  "model_mb": 133.911558,
+  "lat_mean_s": 0.009273582935000918,
+  "lat_p95_s": 0.011979332350000505,
+  "throughput_ex_s": 409.9428708124583,
+  "peak_vram_train_gb": 1.732796416,
+  "peak_vram_infer_gb": 0.977183232,
+  "lote_vs_b1_concordancia": 1.0,
+  "curve": "[{\"epoch\": 1, \"val_loss\": 0.3912705883537371, \"elapsed_min\": 0.32919941436666705}, {\"epoch\": 2, \"val_loss\": 0.38046052283847454, \"elapsed_min\": 0.6649678038333339}, {\"epoch\": 3, \"val_loss\": 0.46359484957665514, \"elapsed_min\": 0.9974789894500001}]",
+  "debug": false
+}

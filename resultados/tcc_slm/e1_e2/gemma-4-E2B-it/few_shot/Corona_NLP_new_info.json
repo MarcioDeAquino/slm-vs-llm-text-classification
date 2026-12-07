@@ -1,0 +1,12 @@
+{
+  "model": "google/gemma-4-E2B-it",
+  "dataset": "Corona_NLP_new",
+  "prompt_type": "few_shot",
+  "n": 800,
+  "wall_s": 416.9910758599999,
+  "peak_vram_gb": 10.2563968,
+  "batch_size": 16,
+  "throughput_ex_s": 16.0508995593397,
+  "peak_vram_batch_gb": 10.82298368,
+  "thinking_rate": 0.0
+}

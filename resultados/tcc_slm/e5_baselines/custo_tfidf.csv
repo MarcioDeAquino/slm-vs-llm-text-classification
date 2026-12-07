@@ -1,0 +1,5 @@
+model,dataset,device,best_C,val_F1w,train_min,n_features,params_m,model_mb,lat_mean_s,lat_p95_s,throughput_ex_s,peak_vram_train_gb,peak_vram_infer_gb
+TF-IDF+LR,sms_spam,CPU,100,0.984,0.019726,10868,0.010868,0.327054,0.001438,0.002105,17961.858487,0.0,0.0
+TF-IDF+LR,financial_sentiment,CPU,10,0.806,0.097801,11415,0.034245,0.542997,0.002514,0.005527,8867.50608,0.0,0.0
+TF-IDF+LR,Corona_NLP_new,CPU,100,0.7133,0.141142,35789,0.107367,1.71503,0.001324,0.001683,17249.166714,0.0,0.0
+TF-IDF+LR,ecommerceDataset,CPU,100,0.9609,0.246096,149900,0.5996,8.706812,0.002582,0.003479,5347.260559,0.0,0.0

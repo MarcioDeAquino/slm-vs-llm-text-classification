@@ -1,0 +1,11 @@
+{
+  "model": "google/gemma-4-E4B-it",
+  "loader": "AutoModelForCausalLM",
+  "dtype": "torch.bfloat16",
+  "gpu": "NVIDIA L4",
+  "transformers": "5.24.0",
+  "torch": "2.14.1+cu130",
+  "params_total_b": 7.941100832,
+  "params_text_b": 7.463013376,
+  "weights_gb": 15.892164096
+}

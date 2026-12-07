@@ -1,0 +1,5 @@
+model,dataset,F1w_valid,ACC,F1w_zero,ACC_zero,ganho_F1w,ganho_ACC,train_min
+Qwen3.5-9B,sms_spam,0.99,0.99,0.9111,0.9012,0.0789,0.0888,21.2373
+Qwen3.5-9B,financial_sentiment,0.8958,0.8962,0.8335,0.8312,0.0623,0.065,20.5345
+Qwen3.5-9B,Corona_NLP_new,0.8708,0.8712,0.488,0.4862,0.3828,0.385,58.5275
+Qwen3.5-9B,ecommerceDataset,0.9688,0.9688,0.8914,0.8912,0.0774,0.0776,105.2885

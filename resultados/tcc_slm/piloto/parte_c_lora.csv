@@ -1,0 +1,5 @@
+model,status,loss_inicio,loss_fim,s_por_passo,peak_vram_treino_gb,estim_min_por_epoca,ACC_50_ex,U/E_50_ex
+Qwen3.5-0.8B,ok,0.1503,0.0029,0.678,6.1,5.7,0.98,0.0
+gemma-4-E2B-it,ok,0.3441,0.0003,0.966,16.24,8.1,0.98,0.0
+Qwen3.5-4B,ok,0.0683,0.0073,2.153,13.44,18.0,0.9,0.0
+gemma-4-E4B-it,ok,0.1595,0.0002,1.579,22.26,13.2,0.98,0.0

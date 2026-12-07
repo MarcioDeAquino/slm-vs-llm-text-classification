@@ -1,0 +1,11 @@
+# Experimentos com modelos generativos (Google Colab, GPU L4, Python 3.13)
+transformers>=5
+accelerate
+peft
+torch
+# Análise, baselines e figuras
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib

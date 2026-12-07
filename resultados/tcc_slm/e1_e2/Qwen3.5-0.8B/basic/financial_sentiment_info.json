@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen3.5-0.8B",
+  "dataset": "financial_sentiment",
+  "prompt_type": "basic",
+  "n": 800,
+  "wall_s": 394.19499122499997,
+  "peak_vram_gb": 1.560186368,
+  "batch_size": 16,
+  "throughput_ex_s": 18.19614047771379,
+  "peak_vram_batch_gb": 2.260083712,
+  "thinking_rate": 0.0
+}

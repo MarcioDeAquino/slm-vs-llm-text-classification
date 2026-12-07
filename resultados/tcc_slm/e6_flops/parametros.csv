@@ -1,0 +1,8 @@
+model,params_total_b,params_text_b,embed_b,lm_head_b,lm_head_tied,N_matmul_b
+Qwen3.5-0.8B,0.7524,0.7524,0.2543,0.2543,True,0.7524
+Qwen3.5-2B,1.8818,1.8818,0.5086,0.5086,True,1.8818
+Qwen3.5-4B,4.2058,4.2058,0.6357,0.6357,True,4.2058
+gemma-4-E2B-it,5.1043,4.6286,2.7515,0.4027,True,2.2798
+gemma-4-E4B-it,7.9411,7.463,3.4897,0.6711,True,4.6444
+Qwen3.5-9B,8.9538,8.9538,1.0171,1.0171,False,7.9367
+distilbert-base-uncased,0.067,0.067,0.0238,0.0,False,0.0431

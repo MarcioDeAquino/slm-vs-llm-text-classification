@@ -1,0 +1,15 @@
+verificação,resultado,detalhe
+Qwen3.5-0.8B: carrega e roda,OK,"AutoModelForCausalLM, 0.75B parâmetros"
+Qwen3.5-0.8B: raciocínio desligado,OK,0.0% das respostas com marcador de raciocínio
+Qwen3.5-0.8B: U/E aceitável (≤ 20%),OK,U/E = 0.0% | estrita = 0.0%
+Qwen3.5-0.8B: respostas curtas,OK,0.0% bateram no limite de 64 tokens
+Qwen3.5-0.8B: lote = individual (≥ 95% mesmo rótulo),OK,95.3% mesmo rótulo
+gemma-4-E2B-it: carrega e roda,OK,"AutoModelForCausalLM, 5.10B parâmetros"
+gemma-4-E2B-it: raciocínio desligado,OK,0.0% das respostas com marcador de raciocínio
+gemma-4-E2B-it: U/E aceitável (≤ 20%),OK,U/E = 0.4% | estrita = 0.4%
+gemma-4-E2B-it: respostas curtas,OK,0.0% bateram no limite de 64 tokens
+gemma-4-E2B-it: lote = individual (≥ 95% mesmo rótulo),OK,100.0% mesmo rótulo
+Qwen3.5-0.8B: LoRA bf16 roda e a perda cai,OK,ok | perda 0.1503 → 0.0029 | VRAM 6.1 GB
+gemma-4-E2B-it: LoRA bf16 roda e a perda cai,OK,ok | perda 0.3441 → 0.0003 | VRAM 16.24 GB
+Qwen3.5-4B: LoRA bf16 roda e a perda cai,OK,ok | perda 0.0683 → 0.0073 | VRAM 13.44 GB
+gemma-4-E4B-it: LoRA bf16 roda e a perda cai,OK,ok | perda 0.1595 → 0.0002 | VRAM 22.26 GB

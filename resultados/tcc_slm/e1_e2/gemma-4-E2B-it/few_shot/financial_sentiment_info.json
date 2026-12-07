@@ -1,0 +1,12 @@
+{
+  "model": "google/gemma-4-E2B-it",
+  "dataset": "financial_sentiment",
+  "prompt_type": "few_shot",
+  "n": 800,
+  "wall_s": 810.3079676039997,
+  "peak_vram_gb": 10.2551296,
+  "batch_size": 16,
+  "throughput_ex_s": 11.26722588861822,
+  "peak_vram_batch_gb": 10.805451264,
+  "thinking_rate": 0.0
+}

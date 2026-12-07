@@ -1,0 +1,55 @@
+{
+  "model": "Qwen/Qwen3.5-9B",
+  "dataset": "financial_sentiment",
+  "loader": "AutoModelForCausalLM",
+  "gpu": "NVIDIA L4",
+  "transformers": "5.24.0",
+  "peft": "0.22.0",
+  "n_train": 3488,
+  "train_cap": null,
+  "n_val_used": 388,
+  "n_truncated": 0,
+  "max_text_tokens": 512,
+  "epochs": 1,
+  "total_steps": 436,
+  "token_budget_start": 2048,
+  "token_budget_end": 2048,
+  "n_oom_retries": 0,
+  "effective_batch": 8,
+  "lr": 0.0002,
+  "lora_r": 16,
+  "lora_alpha": 16,
+  "trainable_params": 43278336,
+  "train_min": 20.534495164333325,
+  "s_per_step": 2.825847958394494,
+  "peak_vram_train_gb": 20.3557888,
+  "weights_gb": 17.92467456,
+  "best_step": 436,
+  "best_val_loss": 0.024253690581691943,
+  "curve": [
+    {
+      "step": 109,
+      "train_loss_recent": 0.03878534247924108,
+      "val_loss": 0.03380226973713059,
+      "elapsed_min": 5.0283299113666695
+    },
+    {
+      "step": 218,
+      "train_loss_recent": 0.03301902271341532,
+      "val_loss": 0.02771494883237426,
+      "elapsed_min": 10.381378486083333
+    },
+    {
+      "step": 327,
+      "train_loss_recent": 0.030668855016119777,
+      "val_loss": 0.027617123935698082,
+      "elapsed_min": 15.380621552366666
+    },
+    {
+      "step": 436,
+      "train_loss_recent": 0.028468931053066627,
+      "val_loss": 0.024253690581691943,
+      "elapsed_min": 20.520665273283324
+    }
+  ]
+}

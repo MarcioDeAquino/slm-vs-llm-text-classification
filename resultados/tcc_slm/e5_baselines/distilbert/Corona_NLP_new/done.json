@@ -1,0 +1,21 @@
+{
+  "model": "DistilBERT",
+  "dataset": "Corona_NLP_new",
+  "device": "Tesla T4",
+  "precision": "bf16",
+  "epochs": 3,
+  "best_epoch": 2,
+  "best_val_loss": 0.3968263854980469,
+  "n_truncated": 0,
+  "train_min": 3.8481224357833335,
+  "params_m": 66.955779,
+  "model_mb": 133.911558,
+  "lat_mean_s": 0.009389126008753692,
+  "lat_p95_s": 0.013408552149985552,
+  "throughput_ex_s": 275.92815375833834,
+  "peak_vram_train_gb": 2.48079104,
+  "peak_vram_infer_gb": 0.992612864,
+  "lote_vs_b1_concordancia": 1.0,
+  "curve": "[{\"epoch\": 1, \"val_loss\": 0.41650421142578126, \"elapsed_min\": 1.2833217829666674}, {\"epoch\": 2, \"val_loss\": 0.3968263854980469, \"elapsed_min\": 2.567324498433334}, {\"epoch\": 3, \"val_loss\": 0.4500305633544922, \"elapsed_min\": 3.8481187763166664}]",
+  "debug": false
+}

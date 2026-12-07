@@ -1,0 +1,15 @@
+{
+  "model": "google/gemma-4-E2B-it",
+  "loader": "AutoModelForCausalLM",
+  "dtype": "torch.bfloat16",
+  "params_total_b": 5.104297504,
+  "params_text_b": 4.628569344,
+  "weights_gb": 10.218215936,
+  "load_s": 42.399718949999965,
+  "peak_vram_infer_gb": 10.25520128,
+  "gpu": "NVIDIA L4",
+  "batch_size": 16,
+  "throughput_ex_s": 19.633442198458045,
+  "batch_vs_single_same_label": 1.0,
+  "batch_vs_single_same_text": 1.0
+}

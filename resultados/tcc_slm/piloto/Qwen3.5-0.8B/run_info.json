@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/Qwen3.5-0.8B",
+  "loader": "AutoModelForCausalLM",
+  "dtype": "torch.bfloat16",
+  "params_total_b": 0.752393024,
+  "params_text_b": 0.752393024,
+  "weights_gb": 1.50480896,
+  "load_s": 15.879668904000027,
+  "peak_vram_infer_gb": 1.582757376,
+  "gpu": "NVIDIA L4",
+  "batch_size": 16,
+  "throughput_ex_s": 20.18653201523809,
+  "batch_vs_single_same_label": 0.953125,
+  "batch_vs_single_same_text": 0.9375
+}

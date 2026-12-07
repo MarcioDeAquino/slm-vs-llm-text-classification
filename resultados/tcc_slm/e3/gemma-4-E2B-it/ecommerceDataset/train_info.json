@@ -1,0 +1,55 @@
+{
+  "model": "google/gemma-4-E2B-it",
+  "dataset": "ecommerceDataset",
+  "loader": "AutoModelForCausalLM",
+  "gpu": "NVIDIA L4",
+  "transformers": "5.24.0",
+  "peft": "0.22.0",
+  "n_train": 9000,
+  "train_cap": null,
+  "n_val_used": 400,
+  "n_truncated": 305,
+  "max_text_tokens": 512,
+  "epochs": 1,
+  "total_steps": 1125,
+  "token_budget_start": 4096,
+  "token_budget_end": 4096,
+  "n_oom_retries": 0,
+  "effective_batch": 8,
+  "lr": 0.0002,
+  "lora_r": 16,
+  "lora_alpha": 16,
+  "trainable_params": 26333184,
+  "train_min": 21.13744038696668,
+  "s_per_step": 1.1273301539715563,
+  "peak_vram_train_gb": 12.189565952,
+  "weights_gb": 10.227728896,
+  "best_step": 1125,
+  "best_val_loss": 0.01933185532764426,
+  "curve": [
+    {
+      "step": 281,
+      "train_loss_recent": 0.020793819568296155,
+      "val_loss": 0.029301150929120827,
+      "elapsed_min": 5.254658345049999
+    },
+    {
+      "step": 562,
+      "train_loss_recent": 0.009993100033462642,
+      "val_loss": 0.022818997340267978,
+      "elapsed_min": 10.56812412891668
+    },
+    {
+      "step": 844,
+      "train_loss_recent": 0.018810355076517574,
+      "val_loss": 0.023481041473496805,
+      "elapsed_min": 15.855035655500009
+    },
+    {
+      "step": 1125,
+      "train_loss_recent": 0.014765032669566613,
+      "val_loss": 0.01933185532764426,
+      "elapsed_min": 21.122728045400013
+    }
+  ]
+}

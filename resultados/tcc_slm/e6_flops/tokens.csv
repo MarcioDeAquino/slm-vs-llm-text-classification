@@ -1,0 +1,29 @@
+model,dataset,n_train,epochs,train_tokens,infer_tokens_mean,in_tok_mean,out_tok_mean,fonte_saida
+Qwen3.5-0.8B,sms_spam,4011,1,450341,114.06,105.06,9.0,E3 (dif. média de entrada 0.00 tokens)
+Qwen3.5-0.8B,financial_sentiment,3488,1,431539,125.49,116.49,9.0,E3 (dif. média de entrada 0.00 tokens)
+Qwen3.5-0.8B,Corona_NLP_new,9000,1,1309902,150.02,141.02,9.0,E3 (dif. média de entrada 0.00 tokens)
+Qwen3.5-0.8B,ecommerceDataset,9000,1,2300493,261.15,251.24,9.91,E3 (dif. média de entrada 0.00 tokens)
+Qwen3.5-2B,sms_spam,4011,1,450341,114.06,105.06,9.0,E3 (dif. média de entrada 0.00 tokens)
+Qwen3.5-2B,financial_sentiment,3488,1,431539,125.49,116.49,9.0,E3 (dif. média de entrada 0.00 tokens)
+Qwen3.5-2B,Corona_NLP_new,9000,1,1309902,150.02,141.02,9.0,E3 (dif. média de entrada 0.00 tokens)
+Qwen3.5-2B,ecommerceDataset,9000,1,2300493,261.15,251.24,9.9,E3 (dif. média de entrada 0.00 tokens)
+Qwen3.5-4B,sms_spam,4011,1,450341,114.06,105.06,9.0,E3 (dif. média de entrada 0.00 tokens)
+Qwen3.5-4B,financial_sentiment,3488,1,431539,125.49,116.49,9.0,E3 (dif. média de entrada 0.00 tokens)
+Qwen3.5-4B,Corona_NLP_new,9000,1,1309902,150.02,141.02,9.0,E3 (dif. média de entrada 0.00 tokens)
+Qwen3.5-4B,ecommerceDataset,9000,1,2300493,261.15,251.24,9.9,E3 (dif. média de entrada 0.00 tokens)
+gemma-4-E2B-it,sms_spam,4011,1,437253,108.79,101.79,7.0,E3 (dif. média de entrada 0.00 tokens)
+gemma-4-E2B-it,financial_sentiment,3488,1,419907,120.1,113.1,7.0,E3 (dif. média de entrada 0.00 tokens)
+gemma-4-E2B-it,Corona_NLP_new,9000,1,1293141,146.38,139.38,7.0,E3 (dif. média de entrada 0.00 tokens)
+gemma-4-E2B-it,ecommerceDataset,9000,1,2237379,252.07,244.72,7.36,E3 (dif. média de entrada 0.00 tokens)
+gemma-4-E4B-it,sms_spam,4011,1,437253,108.79,101.79,7.0,E3 (dif. média de entrada 0.00 tokens)
+gemma-4-E4B-it,financial_sentiment,3488,1,419907,120.1,113.1,7.0,E3 (dif. média de entrada 0.00 tokens)
+gemma-4-E4B-it,Corona_NLP_new,9000,1,1293141,146.38,139.38,7.0,E3 (dif. média de entrada 0.00 tokens)
+gemma-4-E4B-it,ecommerceDataset,9000,1,2237379,252.07,244.72,7.35,E3 (dif. média de entrada 0.00 tokens)
+Qwen3.5-9B,sms_spam,4011,1,450341,114.06,105.06,9.0,E3 (dif. média de entrada 0.00 tokens)
+Qwen3.5-9B,financial_sentiment,3488,1,431539,125.49,116.49,9.0,E3 (dif. média de entrada 0.00 tokens)
+Qwen3.5-9B,Corona_NLP_new,9000,1,1309902,150.02,141.02,9.0,E3 (dif. média de entrada 0.00 tokens)
+Qwen3.5-9B,ecommerceDataset,9000,1,2300493,261.14,251.24,9.9,E3 (dif. média de entrada 0.00 tokens)
+distilbert-base-uncased,sms_spam,4011,3,101786,26.18,26.18,0.0,não se aplica
+distilbert-base-uncased,financial_sentiment,3488,3,106469,31.09,31.09,0.0,não se aplica
+distilbert-base-uncased,Corona_NLP_new,9000,3,499985,58.18,58.18,0.0,não se aplica
+distilbert-base-uncased,ecommerceDataset,9000,3,1332624,142.35,142.35,0.0,não se aplica

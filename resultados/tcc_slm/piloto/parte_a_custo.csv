@@ -1,0 +1,3 @@
+model,lat_mean_s,lat_p95_s,in_tok_mean,out_tok_mean,peak_vram_gb,throughput_ex_s,params_total_b,params_text_b
+Qwen3.5-0.8B,0.4548,0.6639,105.0638,9.4375,1.5828,20.1865,0.7524,0.7524
+gemma-4-E2B-it,0.5071,0.4994,101.7887,7.2912,10.2552,19.6334,5.1043,4.6286

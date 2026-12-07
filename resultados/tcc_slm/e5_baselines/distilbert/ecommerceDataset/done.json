@@ -1,0 +1,21 @@
+{
+  "model": "DistilBERT",
+  "dataset": "ecommerceDataset",
+  "device": "Tesla T4",
+  "precision": "bf16",
+  "epochs": 3,
+  "best_epoch": 3,
+  "best_val_loss": 0.16108436584472657,
+  "n_truncated": 269,
+  "train_min": 10.05609381725,
+  "params_m": 66.956548,
+  "model_mb": 133.913096,
+  "lat_mean_s": 0.011936457802505344,
+  "lat_p95_s": 0.01929244430012886,
+  "throughput_ex_s": 53.46041090410929,
+  "peak_vram_train_gb": 5.666456576,
+  "peak_vram_infer_gb": 1.569173504,
+  "lote_vs_b1_concordancia": 1.0,
+  "curve": "[{\"epoch\": 1, \"val_loss\": 0.21100469970703126, \"elapsed_min\": 3.351694168700002}, {\"epoch\": 2, \"val_loss\": 0.16870065307617188, \"elapsed_min\": 6.701804295833336}, {\"epoch\": 3, \"val_loss\": 0.16108436584472657, \"elapsed_min\": 10.052800107533335}]",
+  "debug": false
+}

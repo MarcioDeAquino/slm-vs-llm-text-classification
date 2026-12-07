@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen3.5-0.8B",
+  "dataset": "Corona_NLP_new",
+  "prompt_type": "few_shot",
+  "n": 800,
+  "wall_s": 434.0304992860001,
+  "peak_vram_gb": 1.584167424,
+  "batch_size": 16,
+  "throughput_ex_s": 13.47564085372048,
+  "peak_vram_batch_gb": 2.617257472,
+  "thinking_rate": 0.0
+}

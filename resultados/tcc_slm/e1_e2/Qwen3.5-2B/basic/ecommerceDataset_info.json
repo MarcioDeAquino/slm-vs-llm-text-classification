@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen3.5-2B",
+  "dataset": "ecommerceDataset",
+  "prompt_type": "basic",
+  "n": 800,
+  "wall_s": 559.4526702849998,
+  "peak_vram_gb": 4.148273152,
+  "batch_size": 16,
+  "throughput_ex_s": 6.489026124152854,
+  "peak_vram_batch_gb": 6.785637888,
+  "thinking_rate": 0.0
+}

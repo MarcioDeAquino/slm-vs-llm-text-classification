@@ -1,0 +1,11 @@
+{
+  "model": "Qwen/Qwen3.5-0.8B",
+  "loader": "AutoModelForCausalLM",
+  "dtype": "torch.bfloat16",
+  "gpu": "NVIDIA L4",
+  "transformers": "5.24.0",
+  "torch": "2.14.1+cu130",
+  "params_total_b": 0.752393024,
+  "params_text_b": 0.752393024,
+  "weights_gb": 1.50480896
+}

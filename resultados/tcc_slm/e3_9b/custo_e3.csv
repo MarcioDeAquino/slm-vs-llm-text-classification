@@ -1,0 +1,5 @@
+model,prompt,dataset,train_min,s_per_step,total_steps,best_step,best_val_loss,n_truncated,peak_vram_train_gb,trainable_params_m,lat_mean_s,lat_p95_s,in_tok_mean,out_tok_mean,in_tok_total,out_tok_total,peak_vram_infer_gb,thinking_rate
+Qwen3.5-9B,finetune,sms_spam,21.2373,2.5383,502,502,0.0048,0,20.4275,43.2783,0.6857,0.6999,105.0638,9.0,84051,7200,18.2509,0.0
+Qwen3.5-9B,finetune,financial_sentiment,20.5345,2.8258,436,436,0.0243,0,20.3558,43.2783,0.6905,0.7051,116.4862,9.0,93189,7200,18.2048,0.0
+Qwen3.5-9B,finetune,Corona_NLP_new,58.5275,3.1215,1125,1125,0.0483,0,20.3266,43.2783,0.6963,0.7144,141.02,9.0,112816,7200,18.2195,0.0
+Qwen3.5-9B,finetune,ecommerceDataset,105.2885,5.6154,1125,1125,0.0175,320,20.6018,43.2783,0.8102,0.9535,251.2438,9.8975,200995,7918,18.8516,0.0
